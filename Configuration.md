@@ -1,0 +1,3 @@
+# Areaselector Plugin configuration
+
+TBD
