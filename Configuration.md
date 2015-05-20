@@ -1,3 +1,4 @@
 # Areaselector Plugin configuration
 
-TBD
+![](https://raw.githubusercontent.com/wiki/JOSM/JOSM-areaselector/imgs/Preferences.png)
+
