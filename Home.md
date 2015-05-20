@@ -4,7 +4,7 @@
 
 Areaselector was designed to help mapping buildings in Austria based on basemap.at images. This imagery is good but could have a little bit higher quality to better detect edges. That is also the main reason why the algorithm has been adjusted to work as good as possible with that images.
 
-![](https://raw.githubusercontent.com/wiki/JOSM/JOSM-areaselector/imgs/Preferences.png)
+![](https://raw.githubusercontent.com/wiki/JOSM/JOSM-areaselector/imgs/Example2.png)
 
 ## How does it work
 
