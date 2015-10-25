@@ -6,6 +6,10 @@ Areaselector was designed to help mapping buildings in Austria based on basemap.
 
 ![](https://raw.githubusercontent.com/wiki/JOSM/JOSM-areaselector/imgs/Example2.png)
 
+## How can I configure it?
+
+See [Configuration](https://github.com/JOSM/JOSM-areaselector/wiki/Configuration)
+
 ## How does it work
 
 Areaselector records the point where you click in JOSM and renders all background layers together.
